@@ -5,7 +5,7 @@ description: Conducts multi-axis code review. Use before merging any change. Use
 
 # Code Review and Quality
 
-**Write the report in /tmp/AI_REVIEW.md in chinese**
+**Write the report in /tmp/AI_REVIEW.md in Chinese**
 
 ## Overview
 
